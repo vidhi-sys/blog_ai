@@ -1,0 +1,14 @@
+research_task:
+  description: >
+    Research the topic: {topic}
+    Provide key insights, statistics, and structure.
+  expected_output: >
+    Bullet point research summary.
+  agent: researcher
+
+writing_task:
+  description: >
+    Write a 800-word blog article based on the research.
+  expected_output: >
+    Full blog article in markdown format.
+  agent: writer
